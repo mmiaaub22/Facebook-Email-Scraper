@@ -1,17 +1,15 @@
-
 {
-  "name": "facebook-search-scraper-demo",
+  "name": "fb-scraper-render-fixed",
   "version": "1.0.0",
-  "description": "Demo web app to run a keyword search on m.facebook.com with mobile emulation + cookie injection and scrape pattern-matched results.",
-  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
   "scripts": {
     "start": "node server.js"
   },
-  "author": "",
-  "license": "MIT",
   "dependencies": {
+    "express": "^4.19.2",
     "cors": "^2.8.5",
-    "express": "^4.18.2",
     "playwright": "^1.48.0"
   }
 }
+
